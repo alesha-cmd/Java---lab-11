@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ru.university.lab10.calculator.CalculatorController"
+      spacing="10" alignment="CENTER" VBox.vgrow="ALWAYS">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <TextField fx:id="display" editable="false" alignment="CENTER_RIGHT"
+               style="-fx-font-size: 24px; -fx-pref-height: 60px;" VBox.vgrow="ALWAYS"/>
+
+    <GridPane hgap="5" vgap="5" VBox.vgrow="ALWAYS"
+              GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+            <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+            <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+            <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+            <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+        </rowConstraints>
+
+        <Button text="C" onAction="#onClear" maxWidth="Infinity" maxHeight="Infinity" GridPane.columnSpan="2" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Button text="/" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <Button text="*" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Button text="7" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Button text="8" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Button text="9" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <Button text="-" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+        <Button text="4" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Button text="5" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Button text="6" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <Button text="+" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+        <Button text="1" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Button text="2" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        <Button text="3" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+        <Button text="=" onAction="#onEquals" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="3" GridPane.rowSpan="2"/>
+
+        <Button text="0" onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+        <Button text="." onAction="#onNumber" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="4" GridPane.columnIndex="2"/>
+    </GridPane>
+</VBox>

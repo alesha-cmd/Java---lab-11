@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.canvas.Canvas?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ru.university.lab10.shapes.ShapesController">
+
+    <top>
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10px; -fx-background-color: #f0f0f0;">
+            <Button text="Добавить прямоугольник" onAction="#addRectangle"/>
+            <Button text="Добавить круг" onAction="#addCircle"/>
+            <Label text="ЛКМ - перетащить на передний план, ПКМ - сменить цвет"/>
+        </HBox>
+    </top>
+
+    <center>
+        <!-- Панель-контейнер нужна для автоматического изменения размера Canvas -->
+        <Pane fx:id="canvasPane" style="-fx-background-color: white;">
+            <Canvas fx:id="canvas" />
+        </Pane>
+    </center>
+</BorderPane>
